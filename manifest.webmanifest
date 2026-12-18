@@ -1,0 +1,8 @@
+{
+  "name": "중국어 학습기",
+  "short_name": "중국어 학습",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8fd",
+  "theme_color": "#176ad3"
+}
